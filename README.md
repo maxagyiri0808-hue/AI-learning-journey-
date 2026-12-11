@@ -29,4 +29,4 @@ I am developing my knowledge and practical skills to understand how AI works and
 This repository will document my learning, experiments, ideas, and projects.
 
 ---
-**Learning today. Building tomorrow.**
+**Learning today. Building tomorrow.**.
